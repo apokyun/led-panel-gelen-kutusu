@@ -2,6 +2,16 @@
  "version": 1,
  "items": [
   {
+   "id": "20261129-0038-arabanin-sahibi-vurduruyor",
+   "title": "Bu arabanın sahibi vurduruyor",
+   "file": "inbox/cizimler/20261129-0038-arabanin-sahibi-vurduruyor.json",
+   "rev": "ce27108de8",
+   "w": 96,
+   "h": 16,
+   "frames": 156,
+   "created": "2026-11-29T00:38:00+03:00"
+  },
+  {
    "id": "20261120-1929-kirmizi-sacli-kiz",
    "title": "Kırmızı saçlı kız",
    "file": "inbox/cizimler/20261120-1929-kirmizi-sacli-kiz.json",
