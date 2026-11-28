@@ -858,7 +858,7 @@ const Core = (() => {
   function decodeDrawing(j) {
     if (!j || typeof j !== 'object') throw new Error('çizim boş');
     const w = j.w | 0, h = j.h | 0;
-    if (w < 1 || h < 1 || w > 64 || h > 64) throw new Error('boyut geçersiz');
+    if (w < 1 || h < 1 || w > 192 || h > 192) throw new Error('boyut geçersiz');
     const pal = {};
     for (const k in (j.palette || {})) {
       const m = /^#?([0-9a-f]{6})$/i.exec(String(j.palette[k]));
